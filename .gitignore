@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+DGM4/
+checkpoints/
+results/
+figures/
+*.pt
+*.pth
+*.npz
+*.log
+.DS_Store
